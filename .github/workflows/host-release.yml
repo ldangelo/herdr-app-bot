@@ -87,7 +87,7 @@ jobs:
         with:
           node-version: 24
 
-      - uses: actions/download-artifact@v5
+      - uses: actions/download-artifact@v8
         with:
           path: dist/parts
           pattern: host-*
