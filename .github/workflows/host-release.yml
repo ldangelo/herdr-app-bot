@@ -67,7 +67,7 @@ jobs:
         if: matrix.smoke
         run: HERDR_BOT_HOST_BIN="$PWD/dist/host/herdr-bot-${{ matrix.key }}" node --test core/test/serve-ws.test.ts
 
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v7
         with:
           name: host-${{ matrix.key }}
           path: dist/host/
